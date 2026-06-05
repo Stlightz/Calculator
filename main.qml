@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
 
+
 Window {
     width: 480
     height: 600
@@ -16,13 +17,17 @@ Window {
         ColumnLayout {
             anchors.fill: parent
             spacing: 12
-            anchors.margins: 14
+            anchors.margins: Qt.platform.os === "android"? 25: 14
+
+
+
 
             // Display
             Rectangle {
                 Layout.fillWidth: true
-                Layout.preferredHeight: 100
-                color: "#242B29"
+                Layout.preferredHeight: Qt.platform.os === "android"? 350:100
+                Layout.topMargin: Qt.platform.os === "android"? 30:10
+                color: Qt.platform.os ==="android"? "#1A1F1E":"#242B29"
                 radius: 16
 
                 // Expression / sign line
