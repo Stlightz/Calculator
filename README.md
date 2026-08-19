@@ -84,8 +84,9 @@ The project can also be opened directly in Qt Creator.
 4. Build the project.
 5. Run the application.
 
-📸 Preview
+   Prewiew:
 
+<img width="960" height="1280" alt="5267252312072198088 (1)" src="https://github.com/user-attachments/assets/08f5e8d8-ee5e-491d-8e70-e55add527a91" />
 
 
 🎯 About the Project
