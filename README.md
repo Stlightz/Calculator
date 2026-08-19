@@ -24,14 +24,7 @@ The project combines a C++ application layer with a QML-based graphical interfac
 
 📁 Project Structure
 
-Calculator/
-├── calculator.cpp
-├── calculator.h
-├── main.cpp
-├── main.qml
-├── Calculator_ru_RU.ts
-├── CMakeLists.txt
-└── README.md
+
 
 C++ Backend
 
